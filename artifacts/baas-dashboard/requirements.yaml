@@ -1,0 +1,13 @@
+packages:
+  "recharts": "For analytics charts on the Logs & Analytics page"
+  "react-hook-form": "For robust form management"
+  "@hookform/resolvers": "For Zod schema validation in forms"
+  "date-fns": "For formatting timestamps and generating chart data"
+  "zod": "For schema definition"
+  "uuid": "For generating mock IDs"
+
+images: []
+
+notes:
+  - "Pure frontend application. All state is mocked using localStorage and React Query to simulate real API latency and persistence."
+  - "App forces dark mode by default to match the requested Supabase/Stripe aesthetic."
